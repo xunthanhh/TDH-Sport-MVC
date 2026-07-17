@@ -1,0 +1,35 @@
+@model object
+
+@{
+    var type = Model?.GetType();
+
+    int size = (int?)(type?.GetProperty("Size")?.GetValue(Model)) ?? 120;
+    string color = (string?)(type?.GetProperty("Color")?.GetValue(Model)) ?? "#111111";
+    bool showWordmark = (bool?)(type?.GetProperty("ShowWordmark")?.GetValue(Model)) ?? true;
+    string className = (string?)(type?.GetProperty("ClassName")?.GetValue(Model)) ?? "";
+}
+
+<svg viewBox="0 0 400 420" width="@size" height="@(size * 1.05)" fill="none" xmlns="http://www.w3.org/2000/svg" class="@className" aria-label="TDH Sport">
+    <path d="M 84 280 A 160 160 0 1 1 316 280" stroke="@color" stroke-width="4.5" stroke-linecap="round" fill="none" opacity="0.85" />
+    <g transform="translate(200, 48)">
+        <path d="M0 -14 L2.2 -2.2 L14 0 L2.2 2.2 L0 14 L-2.2 2.2 L-14 0 L-2.2 -2.2 Z" fill="@color" />
+    </g>
+    <rect x="90" y="118" width="130" height="14" rx="2" fill="@color" />
+    <rect x="140" y="118" width="24" height="178" rx="2" fill="@color" />
+    <rect x="178" y="118" width="18" height="178" rx="2" fill="@color" />
+    <path d="M 196 118 C 290 118 300 296 196 296" stroke="@color" stroke-width="18" stroke-linecap="round" fill="none" />
+    <rect x="196" y="118" width="38" height="14" rx="2" fill="@color" />
+    <rect x="196" y="282" width="38" height="14" rx="2" fill="@color" />
+    <rect x="256" y="118" width="18" height="178" rx="2" fill="@color" />
+    <rect x="306" y="118" width="18" height="178" rx="2" fill="@color" />
+    <rect x="256" y="196" width="68" height="14" rx="2" fill="@color" />
+    @if (showWordmark)
+    {
+        <g transform="translate(200, 340)">
+            <rect x="-80" y="4" width="48" height="1.5" fill="@color" opacity="0.7" />
+            <rect x="32" y="4" width="48" height="1.5" fill="@color" opacity="0.7" />
+            <text x="0" y="0" text-anchor="middle" font-family="'Archivo', 'Arial', sans-serif" font-weight="700" font-size="22" letter-spacing="10" fill="@color">TDH</text>
+            <text x="0" y="26" text-anchor="middle" font-family="'Inter', 'Arial', sans-serif" font-weight="400" font-size="11" letter-spacing="4" fill="@color" opacity="0.75">PERFORMANCE &#183; STYLE &#183; PASSION</text>
+        </g>
+    }
+</svg>

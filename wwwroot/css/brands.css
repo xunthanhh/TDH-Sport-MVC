@@ -1,0 +1,2 @@
+.brands__item { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.5rem, 3.5vw, 2.8rem); letter-spacing: -0.02em; color: var(--neutral-400); white-space: nowrap; transition: color 0.3s var(--ease-out); text-transform: uppercase; }
+.brands__item:hover { color: var(--neutral-900); }

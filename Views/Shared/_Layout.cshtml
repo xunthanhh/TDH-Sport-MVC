@@ -1,0 +1,276 @@
+@{
+    var year = DateTime.Now.Year;
+    var controller = ViewContext.RouteData.Values["controller"]?.ToString() ?? "";
+    var action = ViewContext.RouteData.Values["action"]?.ToString() ?? "";
+    var isHome = controller == "Home" && action == "Index";
+}
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#FFFFFF" />
+    <meta name="description" content="TDH SPORT - Premium Sports Brand. Performance, engineered." />
+    <title>@ViewData["Title"] - TDH Sport</title>
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 420'%3E%3Crect x='90' y='118' width='130' height='14' rx='2' fill='%23111'/%3E%3Crect x='140' y='118' width='24' height='178' rx='2' fill='%23111'/%3E%3Crect x='178' y='118' width='18' height='178' rx='2' fill='%23111'/%3E%3Cpath d='M196 118 C290 118 300 296 196 296' stroke='%23111' stroke-width='18' stroke-linecap='round' fill='none'/%3E%3Crect x='256' y='118' width='18' height='178' rx='2' fill='%23111'/%3E%3Crect x='306' y='118' width='18' height='178' rx='2' fill='%23111'/%3E%3Crect x='256' y='196' width='68' height='14' rx='2' fill='%23111'/%3E%3C/svg%3E" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="~/css/global.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/loader.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/nav.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/hero.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/brands.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/categories.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/collections.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/campaign.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/products.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/stats.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/athlete.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/reviews.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/gallery.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/newsletter.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/footer.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/progress.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/cursor.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/ambient.css" asp-append-version="true" />
+</head>
+<body>
+
+    <!-- ═══ Loader (display:none by default in CSS; JS adds .is-active) ═══ -->
+    <div id="tdh-loader" class="loader">
+        <div class="loader__stage">
+            <svg class="loader__svg" viewBox="0 0 400 420" width="280" height="294" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <clipPath id="liquid-clip">
+                        <g class="loader__liquid" transform="translate(0 420)">
+                            <path class="loader__wave-1" d="M -50 -8 Q 50 -18 100 -8 T 200 -8 T 300 -8 T 400 -8 T 500 -8 V 500 H -50 Z" fill="white" />
+                            <path class="loader__wave-2" d="M -50 -4 Q 60 -14 120 -4 T 240 -4 T 360 -4 T 480 -4 V 500 H -50 Z" fill="white" opacity="0.6" />
+                        </g>
+                    </clipPath>
+                    <linearGradient id="sheen-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#FF6A00" stop-opacity="0" />
+                        <stop offset="40%" stop-color="#FF6A00" stop-opacity="0" />
+                        <stop offset="50%" stop-color="#FF6A00" stop-opacity="0.9" />
+                        <stop offset="60%" stop-color="#FF6A00" stop-opacity="0" />
+                        <stop offset="100%" stop-color="#FF6A00" stop-opacity="0" />
+                    </linearGradient>
+                    <filter id="sheen-glow" x="-20%" y="-20%" width="140%" height="140%">
+                        <feGaussianBlur stdDeviation="6" result="blur" />
+                        <feMerge>
+                            <feMergeNode in="blur" />
+                            <feMergeNode in="SourceGraphic" />
+                        </feMerge>
+                    </filter>
+                </defs>
+
+                <g class="loader__outline" stroke="#111111" stroke-width="2" fill="none" opacity="0.18">
+                    <path d="M 84 280 A 160 160 0 1 1 316 280" stroke-linecap="round" />
+                    <path d="M200 34 L202.2 45.8 L214 48 L202.2 50.2 L200 62 L197.8 50.2 L186 48 L197.8 45.8 Z" fill="#111111" stroke="none" />
+                    <rect x="90" y="118" width="130" height="14" rx="2" />
+                    <rect x="140" y="118" width="24" height="178" rx="2" />
+                    <rect x="178" y="118" width="18" height="178" rx="2" />
+                    <path d="M 196 118 C 290 118 300 296 196 296" stroke-width="18" stroke-linecap="round" />
+                    <rect x="196" y="118" width="38" height="14" rx="2" />
+                    <rect x="196" y="282" width="38" height="14" rx="2" />
+                    <rect x="256" y="118" width="18" height="178" rx="2" />
+                    <rect x="306" y="118" width="18" height="178" rx="2" />
+                    <rect x="256" y="196" width="68" height="14" rx="2" />
+                </g>
+
+                <g clip-path="url(#liquid-clip)">
+                    <g fill="#111111">
+                        <path d="M 84 280 A 160 160 0 1 1 316 280" stroke="#111111" stroke-width="4.5" stroke-linecap="round" fill="none" />
+                        <path d="M200 34 L202.2 45.8 L214 48 L202.2 50.2 L200 62 L197.8 50.2 L186 48 L197.8 45.8 Z" />
+                        <rect x="90" y="118" width="130" height="14" rx="2" />
+                        <rect x="140" y="118" width="24" height="178" rx="2" />
+                        <rect x="178" y="118" width="18" height="178" rx="2" />
+                        <path d="M 196 118 C 290 118 300 296 196 296" stroke="#111111" stroke-width="18" stroke-linecap="round" fill="none" />
+                        <rect x="196" y="118" width="38" height="14" rx="2" />
+                        <rect x="196" y="282" width="38" height="14" rx="2" />
+                        <rect x="256" y="118" width="18" height="178" rx="2" />
+                        <rect x="306" y="118" width="18" height="178" rx="2" />
+                        <rect x="256" y="196" width="68" height="14" rx="2" />
+                    </g>
+                </g>
+
+                <g class="loader__sheen">
+                    <rect x="-100" y="0" width="200" height="420" fill="url(#sheen-grad)" filter="url(#sheen-glow)" />
+                </g>
+            </svg>
+
+            <div class="loader__wordmark">
+                <span class="loader__wordmark-tdh">TDH</span>
+                <span class="loader__wordmark-dot">&#183;</span>
+                <span class="loader__wordmark-tag">PERFORMANCE &#183; STYLE &#183; PASSION</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══ Ambient background ═══ -->
+    <div class="ambient" aria-hidden="true">
+        <div class="ambient__glow ambient__glow--1" data-mouse-parallax="0.008"></div>
+        <div class="ambient__glow ambient__glow--2" data-mouse-parallax="0.012"></div>
+        <div class="ambient__grain"></div>
+    </div>
+
+    <!-- ═══ Scroll progress bar ═══ -->
+    <div class="progress" aria-hidden="true">
+        <div class="progress__bar"></div>
+    </div>
+
+    <!-- ═══ Navbar ═══ -->
+    <header class="nav">
+        <div class="nav__inner">
+            <a asp-controller="Home" asp-action="Index" class="nav__logo" aria-label="TDH Sport home" data-cursor="link">
+                <partial name="_TdhLogo" model='new { Size = 44, Color = "#111111", ShowWordmark = false, ClassName = "nav__logo-svg" }' />
+            </a>
+            <nav class="nav__menu" aria-label="Primary">
+                <a asp-controller="Home" asp-action="Index" class="nav__link @(isHome ? "is-active" : "")" data-cursor="link">TRANG CH&#7910;</a>
+                <a asp-controller="Football" asp-action="Index" class="nav__link @(controller == "Football" ? "is-active" : "")" data-cursor="link">B&#211;NG &#272;&#193;</a>
+                <a asp-controller="Badminton" asp-action="Index" class="nav__link @(controller == "Badminton" ? "is-active" : "")" data-cursor="link">C&#7846;U L&#212;NG</a>
+                <a asp-controller="Gym" asp-action="Index" class="nav__link @(controller == "Gym" ? "is-active" : "")" data-cursor="link">GYM</a>
+                <a asp-controller="Products" asp-action="Index" class="nav__link @(controller == "Products" ? "is-active" : "")" data-cursor="link">S&#7842;N PH&#7848;M</a>
+                <a asp-controller="Contact" asp-action="Index" class="nav__link @(controller == "Contact" ? "is-active" : "")" data-cursor="link">LI&#202;N H&#7876;</a>
+            </nav>
+            <div class="nav__actions">
+                <button class="nav__icon" aria-label="Search" data-cursor="link" type="button">
+                    <svg width="1.15em" height="1.15em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.2-3.2" /></svg>
+                </button>
+                <button class="nav__icon" aria-label="Wishlist" data-cursor="link" type="button">
+                    <svg width="1.15em" height="1.15em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-9.2-8.5C1.2 8.5 2.6 5 6 5c2 0 3.2 1.2 4 2.4C10.8 6.2 12 5 14 5c3.4 0 4.8 3.5 3.2 6.5C19 15.6 12 20 12 20Z" /></svg>
+                </button>
+                <button class="nav__icon nav__icon--cart" aria-label="Cart" data-cursor="link" type="button">
+                    <svg width="1.15em" height="1.15em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2.2l1.4 12.2a2 2 0 0 0 2 1.8h8.4a2 2 0 0 0 2-1.7L21 8H6" /><circle cx="9" cy="21" r="1.2" /><circle cx="18" cy="21" r="1.2" /></svg>
+                    <span class="nav__badge">2</span>
+                </button>
+                <a asp-controller="Account" asp-action="Login" class="nav__login" data-magnetic data-ripple data-cursor="link">
+                    <svg width="1.15em" height="1.15em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4" /><path d="M4 20c0-4 4-6 8-6s8 2 8 6" /></svg>
+                    <span>Login</span>
+                </a>
+                <button class="nav__burger nav__burger--open" aria-label="Open menu" data-cursor="link" type="button">
+                    <svg width="1.15em" height="1.15em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18" /></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ═══ Mobile menu ═══ -->
+    <div class="mobile-menu">
+        <div class="mobile-menu__head">
+            <partial name="_TdhLogo" model='new { Size = 40, Color = "#111111", ShowWordmark = false }' />
+            <button class="nav__burger nav__burger--close" aria-label="Close menu" data-cursor="link" type="button">
+                <svg width="1.15em" height="1.15em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18" /></svg>
+            </button>
+        </div>
+        <nav class="mobile-menu__nav">
+            <a asp-controller="Home" asp-action="Index" style="transition-delay: 0.10s" data-cursor="link"><span class="mobile-menu__index">01</span>TRANG CH&#7910;</a>
+            <a asp-controller="Football" asp-action="Index" style="transition-delay: 0.15s" data-cursor="link"><span class="mobile-menu__index">02</span>B&#211;NG &#272;&#193;</a>
+            <a asp-controller="Badminton" asp-action="Index" style="transition-delay: 0.20s" data-cursor="link"><span class="mobile-menu__index">03</span>C&#7846;U L&#212;NG</a>
+            <a asp-controller="Gym" asp-action="Index" style="transition-delay: 0.25s" data-cursor="link"><span class="mobile-menu__index">04</span>GYM</a>
+            <a asp-controller="Products" asp-action="Index" style="transition-delay: 0.30s" data-cursor="link"><span class="mobile-menu__index">05</span>S&#7842;N PH&#7848;M</a>
+            <a asp-controller="Contact" asp-action="Index" style="transition-delay: 0.35s" data-cursor="link"><span class="mobile-menu__index">06</span>LI&#202;N H&#7876;</a>
+        </nav>
+        <div class="mobile-menu__foot">
+            <a asp-controller="Account" asp-action="Login" class="btn btn--light" data-magnetic data-ripple data-cursor="link">
+                <svg width="1.15em" height="1.15em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4" /><path d="M4 20c0-4 4-6 8-6s8 2 8 6" /></svg>
+                <span>Login</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- ═══ Mobile menu overlay (hidden by default, JS toggles .is-visible) ═══ -->
+    <div class="mobile-menu__overlay" aria-hidden="true"></div>
+
+    <!-- ═══ Page content ═══ -->
+    <main id="tdh-app" class="app app--hidden">
+        @RenderBody()
+    </main>
+
+    <!-- ═══ Footer ═══ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <a asp-controller="Home" asp-action="Index" class="footer__logo" data-cursor="link">
+                        <partial name="_TdhLogo" model='new { Size = 56, Color = "#FFFFFF", ShowWordmark = false }' />
+                    </a>
+                    <p class="footer__tag">Performance, engineered. A premium sports brand built for athletes who refuse to settle.</p>
+                    <div class="footer__socials">
+                        <a href="#" class="footer__social-icon" aria-label="Instagram" data-cursor="link">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" /></svg>
+                        </a>
+                        <a href="#" class="footer__social-icon" aria-label="TikTok" data-cursor="link">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3v4a4 4 0 0 0 4 4M12 3v12a4 4 0 1 1-4-4" /></svg>
+                        </a>
+                        <a href="#" class="footer__social-icon" aria-label="YouTube" data-cursor="link">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="4" /><path d="M10 9l5 3-5 3V9z" fill="currentColor" /></svg>
+                        </a>
+                        <a href="#" class="footer__social-icon" aria-label="Facebook" data-cursor="link">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9h3V5h-3a4 4 0 0 0-4 4v2H7v4h3v6h4v-6h3l1-4h-4V9a1 1 0 0 1 1-1z" /></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer__cols">
+                    <div class="footer__col">
+                        <span class="eyebrow">Shop</span>
+                        <ul>
+                            <li><a asp-controller="Football" asp-action="Index" data-cursor="link">B&#243;ng &#272;&#225;</a></li>
+                            <li><a asp-controller="Badminton" asp-action="Index" data-cursor="link">C&#7847;u L&#244;ng</a></li>
+                            <li><a asp-controller="Gym" asp-action="Index" data-cursor="link">Gym</a></li>
+                            <li><a asp-controller="Products" asp-action="Index" data-cursor="link">Limited Edition</a></li>
+                            <li><a asp-controller="Products" asp-action="Index" data-cursor="link">New Arrivals</a></li>
+                            <li><a asp-controller="Products" asp-action="Index" data-cursor="link">Best Sellers</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__col">
+                        <span class="eyebrow">Company</span>
+                        <ul>
+                            <li><a href="#" data-cursor="link">About TDH</a></li>
+                            <li><a href="#" data-cursor="link">Athletes</a></li>
+                            <li><a href="#" data-cursor="link">Sustainability</a></li>
+                            <li><a href="#" data-cursor="link">Careers</a></li>
+                            <li><a href="#" data-cursor="link">Press</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__col">
+                        <span class="eyebrow">Support</span>
+                        <ul>
+                            <li><a href="#" data-cursor="link">Shipping</a></li>
+                            <li><a href="#" data-cursor="link">Returns</a></li>
+                            <li><a href="#" data-cursor="link">Size Guide</a></li>
+                            <li><a href="#" data-cursor="link">Track Order</a></li>
+                            <li><a asp-controller="Contact" asp-action="Index" data-cursor="link">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__mega">
+                <span class="footer__mega-text">TDH SPORT</span>
+            </div>
+            <div class="footer__bottom">
+                <span>&copy; @year TDH Sport. All rights reserved.</span>
+                <div class="footer__pay">
+                    <span class="footer__pay-chip" data-cursor="link">VISA</span>
+                    <span class="footer__pay-chip" data-cursor="link">MASTERCARD</span>
+                    <span class="footer__pay-chip" data-cursor="link">AMEX</span>
+                    <span class="footer__pay-chip" data-cursor="link">JCB</span>
+                    <span class="footer__pay-chip" data-cursor="link">MOMO</span>
+                    <span class="footer__pay-chip" data-cursor="link">ZALOPAY</span>
+                    <span class="footer__pay-chip" data-cursor="link">VNPAY</span>
+                </div>
+                <div class="footer__legal">
+                    <a href="#" data-cursor="link">Privacy</a>
+                    <a href="#" data-cursor="link">Terms</a>
+                    <a href="#" data-cursor="link">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="~/js/tdh.js" asp-append-version="true"></script>
+</body>
+</html>

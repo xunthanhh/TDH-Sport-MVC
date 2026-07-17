@@ -1,0 +1,2 @@
+.progress { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 1200; pointer-events: none; }
+.progress__bar { height: 100%; background: var(--orange); transform: scaleX(0); transform-origin: left; transition: transform 0.1s linear; will-change: transform; }

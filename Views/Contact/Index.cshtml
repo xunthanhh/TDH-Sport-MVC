@@ -1,0 +1,55 @@
+@{
+    ViewData["Title"] = "Contact";
+    var success = TempData["ContactSuccess"] as bool? ?? false;
+}
+
+<section class="section" id="contact" style="padding-top: var(--nav-h);">
+    <div class="container" style="max-width: 640px;">
+        <div class="section-head">
+            <span class="eyebrow eyebrow--accent">Get in touch</span>
+            <h2 class="display-lg">Contact <span class="editorial">us</span></h2>
+        </div>
+
+        @if (success)
+        {
+            <div style="padding: 1.2rem 1.5rem; background: rgba(255, 106, 0, 0.08); border: 1px solid rgba(255, 106, 0, 0.2); border-radius: var(--radius-md); margin-bottom: 2rem;">
+                <span style="font-weight: 600; color: var(--orange);">Thank you! Your message has been sent.</span>
+            </div>
+        }
+
+        <p class="body-lg" style="margin-bottom: 2rem;">
+            Questions, partnerships, or press inquiries &#8212; we're here. Reach out and our team will respond within 24 hours.
+        </p>
+
+        <form method="post" asp-controller="Contact" asp-action="Index" style="display: flex; flex-direction: column; gap: 1.2rem;">
+            @Html.AntiForgeryToken()
+            <div style="display: flex; flex-direction: column; gap: 0.4rem;">
+                <label for="Name" class="eyebrow">Name</label>
+                <input type="text" id="Name" name="Name" required placeholder="Your name"
+                       style="padding: 1rem 1.5rem; border-radius: 100px; border: 1.5px solid var(--neutral-300); font-family: var(--font-body); font-size: 1rem; outline: none; transition: border-color 0.3s var(--ease-out);"
+                       data-cursor="link" />
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 0.4rem;">
+                <label for="Email" class="eyebrow">Email</label>
+                <input type="email" id="Email" name="Email" required placeholder="your@email.com"
+                       style="padding: 1rem 1.5rem; border-radius: 100px; border: 1.5px solid var(--neutral-300); font-family: var(--font-body); font-size: 1rem; outline: none; transition: border-color 0.3s var(--ease-out);"
+                       data-cursor="link" />
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 0.4rem;">
+                <label for="Phone" class="eyebrow">Phone (optional)</label>
+                <input type="tel" id="Phone" name="Phone" placeholder="Your phone number"
+                       style="padding: 1rem 1.5rem; border-radius: 100px; border: 1.5px solid var(--neutral-300); font-family: var(--font-body); font-size: 1rem; outline: none; transition: border-color 0.3s var(--ease-out);"
+                       data-cursor="link" />
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 0.4rem;">
+                <label for="Message" class="eyebrow">Message</label>
+                <textarea id="Message" name="Message" required rows="5" placeholder="Your message"
+                          style="padding: 1rem 1.5rem; border-radius: var(--radius-md); border: 1.5px solid var(--neutral-300); font-family: var(--font-body); font-size: 1rem; outline: none; transition: border-color 0.3s var(--ease-out); resize: vertical;"
+                          data-cursor="link"></textarea>
+            </div>
+            <button type="submit" class="btn" data-magnetic data-ripple data-cursor="link" style="justify-content: center; margin-top: 0.5rem;">
+                <span>Send message</span><span class="btn__arrow">&#8594;</span>
+            </button>
+        </form>
+    </div>
+</section>

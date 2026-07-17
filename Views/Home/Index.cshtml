@@ -1,0 +1,645 @@
+@{
+    ViewData["Title"] = "Home";
+}
+
+<!-- ═══ HERO ═══ -->
+<section id="home" class="hero">
+    <div class="hero__media" data-mouse-parallax="0.01">
+        <img src="https://images.pexels.com/photos/5634121/pexels-photo-5634121.jpeg?auto=compress&cs=tinysrgb&w=2400"
+             alt="Athlete sprinting on track at dusk" loading="eager" />
+        <div class="hero__media-tint"></div>
+        <div class="hero__media-float" data-mouse-parallax="0.006"></div>
+    </div>
+
+    <div class="hero__decor" aria-hidden="true">
+        <span class="hero__decor-ring" data-mouse-parallax="0.04"></span>
+        <span class="hero__decor-dot" data-mouse-parallax="0.06"></span>
+    </div>
+
+    <div class="hero__content">
+        <div class="hero__eyebrow split-line split-line--d1">
+            <span class="eyebrow eyebrow--accent">Performance, Engineered</span>
+        </div>
+        <h1 class="hero__title">
+            <span class="split-line split-line--d1"><span>BEYOND</span></span>
+            <span class="split-line split-line--d2"><span>LIMITS</span></span>
+            <span class="split-line split-line--d3">
+                <span class="hero__title-italic editorial">engineered</span>
+            </span>
+        </h1>
+        <div class="hero__foot">
+            <div class="hero__desc split-line split-line--d4">
+                <span>Premium sportswear, footwear and equipment &#8212; crafted for athletes who refuse to settle. Every fibre, every stitch, every second.</span>
+            </div>
+            <div class="hero__cta split-line split-line--d4">
+                <span class="hero__cta-row">
+                    <a asp-controller="Products" asp-action="Index" class="btn" data-magnetic data-ripple data-cursor="link">
+                        <span>Shop the collection</span><span class="btn__arrow">&#8594;</span>
+                    </a>
+                    <a href="#athlete" class="link-underline" data-cursor="link">Watch the film</a>
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero__scroll">
+        <span class="eyebrow">Scroll</span>
+        <span class="hero__scroll-line"></span>
+    </div>
+</section>
+
+<!-- ═══ BRANDS ═══ -->
+<section class="brands section--tight" aria-label="Trusted brand partners">
+    <div class="container">
+        <p class="eyebrow text-center reveal reveal--fade" data-reveal>
+            Trusted by the world's finest athletes &amp; teams
+        </p>
+    </div>
+    <div class="marquee reveal reveal--fade" data-reveal style="margin-top: 2.5rem">
+        <div class="marquee__track">
+            <span class="brands__item" data-cursor="link">NIKE</span>
+            <span class="brands__item" data-cursor="link">ADIDAS</span>
+            <span class="brands__item" data-cursor="link">PUMA</span>
+            <span class="brands__item" data-cursor="link">UNDER ARMOUR</span>
+            <span class="brands__item" data-cursor="link">NEW BALANCE</span>
+            <span class="brands__item" data-cursor="link">ASICS</span>
+            <span class="brands__item" data-cursor="link">WILSON</span>
+            <span class="brands__item" data-cursor="link">YONEX</span>
+            <span class="brands__item" data-cursor="link">NIKE</span>
+            <span class="brands__item" data-cursor="link">ADIDAS</span>
+            <span class="brands__item" data-cursor="link">PUMA</span>
+            <span class="brands__item" data-cursor="link">UNDER ARMOUR</span>
+            <span class="brands__item" data-cursor="link">NEW BALANCE</span>
+            <span class="brands__item" data-cursor="link">ASICS</span>
+            <span class="brands__item" data-cursor="link">WILSON</span>
+            <span class="brands__item" data-cursor="link">YONEX</span>
+        </div>
+    </div>
+</section>
+
+<!-- ═══ CATEGORIES ═══ -->
+<section class="section categories" id="categories">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow eyebrow--accent reveal reveal--fade" data-reveal>Explore the range</span>
+            <div class="section-head__row">
+                <h2 class="display-lg reveal" data-reveal>Sport <span class="editorial">categories</span></h2>
+                <a asp-controller="Products" asp-action="Index" class="link-underline reveal reveal--delay-2" data-reveal data-cursor="link">View all &#8594;</a>
+            </div>
+        </div>
+        <div class="categories__grid">
+            <a asp-controller="Football" asp-action="Index" class="category-card reveal" data-reveal data-tilt data-cursor="card" style="transition-delay: 0s">
+                <div class="category-card__media zoom-wrap">
+                    <img src="https://images.pexels.com/photos/32573999/pexels-photo-32573999.jpeg?auto=compress&cs=tinysrgb&w=1800" alt="B&#243;ng &#272;&#225;" loading="lazy" />
+                    <div class="category-card__tint"></div>
+                    <div class="category-card__reflect"></div>
+                    <span class="category-card__index">01</span>
+                </div>
+                <div class="category-card__body">
+                    <div class="category-card__head">
+                        <h3 class="category-card__name">B&#243;ng &#272;&#225;</h3>
+                        <span class="category-card__en">Football</span>
+                    </div>
+                    <p class="category-card__desc">Match-grade boots, kits &amp; gloves engineered for the pitch.</p>
+                    <div class="category-card__foot">
+                        <span class="category-card__count">128 products</span>
+                        <span class="category-card__arrow">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+                        </span>
+                    </div>
+                </div>
+            </a>
+            <a asp-controller="Badminton" asp-action="Index" class="category-card reveal" data-reveal data-tilt data-cursor="card" style="transition-delay: 0.12s">
+                <div class="category-card__media zoom-wrap">
+                    <img src="https://images.pexels.com/photos/12887090/pexels-photo-12887090.jpeg?auto=compress&cs=tinysrgb&w=1800" alt="C&#7847;u L&#244;ng" loading="lazy" />
+                    <div class="category-card__tint"></div>
+                    <div class="category-card__reflect"></div>
+                    <span class="category-card__index">02</span>
+                </div>
+                <div class="category-card__body">
+                    <div class="category-card__head">
+                        <h3 class="category-card__name">C&#7847;u L&#244;ng</h3>
+                        <span class="category-card__en">Badminton</span>
+                    </div>
+                    <p class="category-card__desc">Pro rackets, shuttlecocks &amp; apparel for court dominance.</p>
+                    <div class="category-card__foot">
+                        <span class="category-card__count">74 products</span>
+                        <span class="category-card__arrow">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+                        </span>
+                    </div>
+                </div>
+            </a>
+            <a asp-controller="Gym" asp-action="Index" class="category-card reveal" data-reveal data-tilt data-cursor="card" style="transition-delay: 0.24s">
+                <div class="category-card__media zoom-wrap">
+                    <img src="https://images.pexels.com/photos/16976087/pexels-photo-16976087.jpeg?auto=compress&cs=tinysrgb&w=1800" alt="Gym" loading="lazy" />
+                    <div class="category-card__tint"></div>
+                    <div class="category-card__reflect"></div>
+                    <span class="category-card__index">03</span>
+                </div>
+                <div class="category-card__body">
+                    <div class="category-card__head">
+                        <h3 class="category-card__name">Gym</h3>
+                        <span class="category-card__en">Training</span>
+                    </div>
+                    <p class="category-card__desc">Performance apparel, gear &amp; accessories for the iron room.</p>
+                    <div class="category-card__foot">
+                        <span class="category-card__count">96 products</span>
+                        <span class="category-card__arrow">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+                        </span>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ═══ COLLECTIONS ═══ -->
+<section class="section collections">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow eyebrow--accent reveal reveal--fade" data-reveal>Curated edits</span>
+            <h2 class="display-lg reveal" data-reveal>Featured <span class="editorial">collections</span></h2>
+        </div>
+        <div class="collections__grid">
+            <a asp-controller="Products" asp-action="Index" class="collection-card collection-card--wide reveal reveal--clip" data-reveal data-cursor="card" style="transition-delay: 0s">
+                <div class="collection-card__media zoom-wrap">
+                    <img src="https://images.pexels.com/photos/33995260/pexels-photo-33995260.jpeg?auto=compress&cs=tinysrgb&w=1800" alt="Velocity Series" loading="lazy" />
+                    <div class="collection-card__tint"></div>
+                </div>
+                <div class="collection-card__body">
+                    <span class="eyebrow eyebrow--accent">New season</span>
+                    <h3 class="collection-card__title">Velocity Series</h3>
+                    <p class="collection-card__desc">Aerodynamic race-day kits built for personal records.</p>
+                    <span class="link-underline collection-card__cta">Discover &#8594;</span>
+                </div>
+            </a>
+            <a asp-controller="Products" asp-action="Index" class="collection-card collection-card--tall reveal reveal--clip" data-reveal data-cursor="card" style="transition-delay: 0.1s">
+                <div class="collection-card__media zoom-wrap">
+                    <img src="https://images.pexels.com/photos/8875080/pexels-photo-8875080.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Apex Training" loading="lazy" />
+                    <div class="collection-card__tint"></div>
+                </div>
+                <div class="collection-card__body">
+                    <span class="eyebrow eyebrow--accent">Limited</span>
+                    <h3 class="collection-card__title">Apex Training</h3>
+                    <p class="collection-card__desc">Studio-grade gym essentials.</p>
+                    <span class="link-underline collection-card__cta">Discover &#8594;</span>
+                </div>
+            </a>
+            <a asp-controller="Products" asp-action="Index" class="collection-card collection-card--std reveal reveal--clip" data-reveal data-cursor="card" style="transition-delay: 0.2s">
+                <div class="collection-card__media zoom-wrap">
+                    <img src="https://images.pexels.com/photos/8007075/pexels-photo-8007075.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Court Classic" loading="lazy" />
+                    <div class="collection-card__tint"></div>
+                </div>
+                <div class="collection-card__body">
+                    <span class="eyebrow eyebrow--accent">Heritage</span>
+                    <h3 class="collection-card__title">Court Classic</h3>
+                    <p class="collection-card__desc">Badminton craftsmanship, refined.</p>
+                    <span class="link-underline collection-card__cta">Discover &#8594;</span>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ═══ CAMPAIGN ═══ -->
+<section class="campaign" id="campaign">
+    <div class="campaign__media">
+        <img src="https://images.pexels.com/photos/30555529/pexels-photo-30555529.jpeg?auto=compress&cs=tinysrgb&w=2400"
+             alt="TDH Sport campaign" loading="lazy" data-parallax="0.12" />
+        <div class="campaign__tint"></div>
+    </div>
+    <div class="campaign__content">
+        <span class="eyebrow eyebrow--accent reveal reveal--fade" data-reveal>The 2026 campaign</span>
+        <h2 class="display-lg reveal" data-reveal style="color: #fff">
+            Built for <span class="editorial">those</span> who chase more
+        </h2>
+        <p class="body-lg campaign__desc reveal reveal--delay-1" data-reveal>
+            A new chapter in performance. Materials reimagined, silhouettes refined, and a relentless pursuit of speed &#8212; worn by champions from Hanoi to Helsinki.
+        </p>
+        <div class="campaign__cta reveal reveal--delay-2" data-reveal>
+            <a asp-controller="Products" asp-action="Index" class="btn btn--light" data-magnetic data-ripple data-cursor="link">
+                <span>Shop new arrivals</span><span class="btn__arrow">&#8594;</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ═══ PRODUCTS ═══ -->
+<section class="section products" id="products">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow eyebrow--accent reveal reveal--fade" data-reveal>The flagship store</span>
+            <div class="section-head__row">
+                <h2 class="display-lg reveal" data-reveal>Featured <span class="editorial">products</span></h2>
+                <div class="products__tabs reveal reveal--delay-2" data-reveal>
+                    <button class="products__tab is-active" data-tab="featured" data-cursor="link" type="button">Featured</button>
+                    <button class="products__tab" data-tab="best" data-cursor="link" type="button">Best Sellers</button>
+                </div>
+            </div>
+        </div>
+        <div class="products__grid">
+            <article class="product-card reveal" data-reveal data-tilt data-cursor="card" data-tag="featured" style="transition-delay: 0s">
+                <div class="product-card__media zoom-wrap">
+                    <img src="https://images.pexels.com/photos/9986259/pexels-photo-9986259.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Velocity Pro Boot" loading="lazy" />
+                    <span class="product-card__badge">New</span>
+                    <button class="product-card__wish" aria-label="Add to wishlist" data-cursor="link" type="button">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-9.2-8.5C1.2 8.5 2.6 5 6 5c2 0 3.2 1.2 4 2.4C10.8 6.2 12 5 14 5c3.4 0 4.8 3.5 3.2 6.5C19 15.6 12 20 12 20Z" /></svg>
+                    </button>
+                    <div class="product-card__hover">
+                        <button class="product-card__quickview" data-cursor="view" type="button">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3" /><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z" /></svg>
+                            <span>Quick View</span>
+                        </button>
+                        <button class="btn btn--light product-card__add" data-magnetic data-ripple data-cursor="link" type="button"><span>Add to cart</span></button>
+                    </div>
+                </div>
+                <div class="product-card__body">
+                    <span class="eyebrow product-card__cat">Football</span>
+                    <h3 class="product-card__name">Velocity Pro Boot</h3>
+                    <div class="product-card__foot">
+                        <span class="product-card__price">2.890.000&#8363;</span>
+                        <span class="product-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card reveal" data-reveal data-tilt data-cursor="card" data-tag="featured" style="transition-delay: 0.08s">
+                <div class="product-card__media zoom-wrap">
+                    <img src="https://images.pexels.com/photos/6878125/pexels-photo-6878125.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Apex Court Racket" loading="lazy" />
+                    <span class="product-card__badge">Bestseller</span>
+                    <button class="product-card__wish" aria-label="Add to wishlist" data-cursor="link" type="button">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-9.2-8.5C1.2 8.5 2.6 5 6 5c2 0 3.2 1.2 4 2.4C10.8 6.2 12 5 14 5c3.4 0 4.8 3.5 3.2 6.5C19 15.6 12 20 12 20Z" /></svg>
+                    </button>
+                    <div class="product-card__hover">
+                        <button class="product-card__quickview" data-cursor="view" type="button">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3" /><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z" /></svg>
+                            <span>Quick View</span>
+                        </button>
+                        <button class="btn btn--light product-card__add" data-magnetic data-ripple data-cursor="link" type="button"><span>Add to cart</span></button>
+                    </div>
+                </div>
+                <div class="product-card__body">
+                    <span class="eyebrow product-card__cat">Badminton</span>
+                    <h3 class="product-card__name">Apex Court Racket</h3>
+                    <div class="product-card__foot">
+                        <span class="product-card__price">3.450.000&#8363;</span>
+                        <span class="product-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card reveal" data-reveal data-tilt data-cursor="card" data-tag="featured" style="transition-delay: 0.16s">
+                <div class="product-card__media zoom-wrap">
+                    <img src="https://images.pexels.com/photos/18256104/pexels-photo-18256104.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Forge Training Tee" loading="lazy" />
+                    <span class="product-card__badge">New</span>
+                    <button class="product-card__wish" aria-label="Add to wishlist" data-cursor="link" type="button">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-9.2-8.5C1.2 8.5 2.6 5 6 5c2 0 3.2 1.2 4 2.4C10.8 6.2 12 5 14 5c3.4 0 4.8 3.5 3.2 6.5C19 15.6 12 20 12 20Z" /></svg>
+                    </button>
+                    <div class="product-card__hover">
+                        <button class="product-card__quickview" data-cursor="view" type="button">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3" /><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z" /></svg>
+                            <span>Quick View</span>
+                        </button>
+                        <button class="btn btn--light product-card__add" data-magnetic data-ripple data-cursor="link" type="button"><span>Add to cart</span></button>
+                    </div>
+                </div>
+                <div class="product-card__body">
+                    <span class="eyebrow product-card__cat">Gym</span>
+                    <h3 class="product-card__name">Forge Training Tee</h3>
+                    <div class="product-card__foot">
+                        <span class="product-card__price">690.000&#8363;</span>
+                        <span class="product-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card reveal" data-reveal data-tilt data-cursor="card" data-tag="best" style="transition-delay: 0s; display: none">
+                <div class="product-card__media zoom-wrap">
+                    <img src="https://images.pexels.com/photos/35162974/pexels-photo-35162974.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Striker Match Kit" loading="lazy" />
+                    <span class="product-card__badge product-card__badge--dark">Bestseller</span>
+                    <button class="product-card__wish" aria-label="Add to wishlist" data-cursor="link" type="button">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-9.2-8.5C1.2 8.5 2.6 5 6 5c2 0 3.2 1.2 4 2.4C10.8 6.2 12 5 14 5c3.4 0 4.8 3.5 3.2 6.5C19 15.6 12 20 12 20Z" /></svg>
+                    </button>
+                    <div class="product-card__hover">
+                        <button class="product-card__quickview" data-cursor="view" type="button">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3" /><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z" /></svg>
+                            <span>Quick View</span>
+                        </button>
+                        <button class="btn btn--light product-card__add" data-magnetic data-ripple data-cursor="link" type="button"><span>Add to cart</span></button>
+                    </div>
+                </div>
+                <div class="product-card__body">
+                    <span class="eyebrow product-card__cat">Football</span>
+                    <h3 class="product-card__name">Striker Match Kit</h3>
+                    <div class="product-card__foot">
+                        <span class="product-card__price">1.890.000&#8363;</span>
+                        <span class="product-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card reveal" data-reveal data-tilt data-cursor="card" data-tag="best" style="transition-delay: 0.08s; display: none">
+                <div class="product-card__media zoom-wrap">
+                    <img src="https://images.pexels.com/photos/3660204/pexels-photo-3660204.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Court Master Pro" loading="lazy" />
+                    <span class="product-card__badge product-card__badge--dark">Bestseller</span>
+                    <button class="product-card__wish" aria-label="Add to wishlist" data-cursor="link" type="button">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-9.2-8.5C1.2 8.5 2.6 5 6 5c2 0 3.2 1.2 4 2.4C10.8 6.2 12 5 14 5c3.4 0 4.8 3.5 3.2 6.5C19 15.6 12 20 12 20Z" /></svg>
+                    </button>
+                    <div class="product-card__hover">
+                        <button class="product-card__quickview" data-cursor="view" type="button">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3" /><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z" /></svg>
+                            <span>Quick View</span>
+                        </button>
+                        <button class="btn btn--light product-card__add" data-magnetic data-ripple data-cursor="link" type="button"><span>Add to cart</span></button>
+                    </div>
+                </div>
+                <div class="product-card__body">
+                    <span class="eyebrow product-card__cat">Badminton</span>
+                    <h3 class="product-card__name">Court Master Pro</h3>
+                    <div class="product-card__foot">
+                        <span class="product-card__price">2.190.000&#8363;</span>
+                        <span class="product-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card reveal" data-reveal data-tilt data-cursor="card" data-tag="best" style="transition-delay: 0.16s; display: none">
+                <div class="product-card__media zoom-wrap">
+                    <img src="https://images.pexels.com/photos/12738154/pexels-photo-12738154.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Iron Will Hoodie" loading="lazy" />
+                    <span class="product-card__badge product-card__badge--dark">Bestseller</span>
+                    <button class="product-card__wish" aria-label="Add to wishlist" data-cursor="link" type="button">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-9.2-8.5C1.2 8.5 2.6 5 6 5c2 0 3.2 1.2 4 2.4C10.8 6.2 12 5 14 5c3.4 0 4.8 3.5 3.2 6.5C19 15.6 12 20 12 20Z" /></svg>
+                    </button>
+                    <div class="product-card__hover">
+                        <button class="product-card__quickview" data-cursor="view" type="button">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3" /><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z" /></svg>
+                            <span>Quick View</span>
+                        </button>
+                        <button class="btn btn--light product-card__add" data-magnetic data-ripple data-cursor="link" type="button"><span>Add to cart</span></button>
+                    </div>
+                </div>
+                <div class="product-card__body">
+                    <span class="eyebrow product-card__cat">Gym</span>
+                    <h3 class="product-card__name">Iron Will Hoodie</h3>
+                    <div class="product-card__foot">
+                        <span class="product-card__price">1.290.000&#8363;</span>
+                        <span class="product-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+
+    <div class="container" style="margin-top: clamp(4rem, 8vw, 7rem)">
+        <div class="section-head">
+            <span class="eyebrow eyebrow--accent reveal reveal--fade" data-reveal>Rare &amp; numbered</span>
+            <h2 class="display-lg reveal" data-reveal>Limited <span class="editorial">edition</span></h2>
+        </div>
+        <div class="limited__grid">
+            <article class="limited-card reveal reveal--clip" data-reveal data-cursor="card" style="transition-delay: 0s">
+                <div class="limited-card__media zoom-wrap">
+                    <img src="https://images.pexels.com/photos/11106317/pexels-photo-11106317.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="TDH Phantom X1" loading="lazy" />
+                    <div class="limited-card__tint"></div>
+                    <span class="limited-card__edition">Edition of 100</span>
+                </div>
+                <div class="limited-card__body">
+                    <div>
+                        <span class="eyebrow eyebrow--accent">Limited</span>
+                        <h3 class="limited-card__name">TDH Phantom X1</h3>
+                    </div>
+                    <div class="limited-card__foot">
+                        <span class="limited-card__price">8.900.000&#8363;</span>
+                        <a asp-controller="Products" asp-action="Index" class="link-underline" data-cursor="link">Reserve &#8594;</a>
+                    </div>
+                </div>
+            </article>
+            <article class="limited-card reveal reveal--clip" data-reveal data-cursor="card" style="transition-delay: 0.12s">
+                <div class="limited-card__media zoom-wrap">
+                    <img src="https://images.pexels.com/photos/30077330/pexels-photo-30077330.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Aurora Court Ltd." loading="lazy" />
+                    <div class="limited-card__tint"></div>
+                    <span class="limited-card__edition">Edition of 50</span>
+                </div>
+                <div class="limited-card__body">
+                    <div>
+                        <span class="eyebrow eyebrow--accent">Limited</span>
+                        <h3 class="limited-card__name">Aurora Court Ltd.</h3>
+                    </div>
+                    <div class="limited-card__foot">
+                        <span class="limited-card__price">12.500.000&#8363;</span>
+                        <a asp-controller="Products" asp-action="Index" class="link-underline" data-cursor="link">Reserve &#8594;</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ═══ STATS ═══ -->
+<section class="section section--dark stats">
+    <div class="container">
+        <div class="stats__head">
+            <span class="eyebrow eyebrow--accent reveal reveal--fade" data-reveal>By the numbers</span>
+            <h2 class="display-lg reveal" data-reveal>Performance <span class="editorial">statistics</span></h2>
+        </div>
+        <div class="stats__grid">
+            <div class="stat reveal" data-reveal style="transition-delay: 0s">
+                <div class="stat__value"><span data-count="12" data-decimals="0" data-suffix="M+">0M+</span></div>
+                <div class="divider"></div>
+                <span class="stat__label">Athletes equipped</span>
+            </div>
+            <div class="stat reveal" data-reveal style="transition-delay: 0.1s">
+                <div class="stat__value"><span data-count="48" data-decimals="0" data-suffix="">0</span></div>
+                <div class="divider"></div>
+                <span class="stat__label">Countries shipped</span>
+            </div>
+            <div class="stat reveal" data-reveal style="transition-delay: 0.2s">
+                <div class="stat__value"><span data-count="99.2" data-decimals="1" data-suffix="%">0%</span></div>
+                <div class="divider"></div>
+                <span class="stat__label">Performance rating</span>
+            </div>
+            <div class="stat reveal" data-reveal style="transition-delay: 0.3s">
+                <div class="stat__value"><span data-count="17" data-decimals="0" data-suffix="">0</span></div>
+                <div class="divider"></div>
+                <span class="stat__label">Years of craft</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══ ATHLETE ═══ -->
+<section class="section athlete" id="athlete">
+    <div class="container athlete__grid">
+        <div class="athlete__media reveal reveal--clip" data-reveal>
+            <div class="zoom-wrap athlete__zoom">
+                <img src="https://images.pexels.com/photos/14406016/pexels-photo-14406016.jpeg?auto=compress&cs=tinysrgb&w=1800"
+                     alt="Featured athlete portrait" loading="lazy" data-parallax="0.08" />
+            </div>
+            <div class="athlete__badge">
+                <span class="eyebrow eyebrow--accent">Athlete</span>
+                <span class="athlete__badge-name">M. Tr&#7847;n</span>
+                <span class="athlete__badge-role">National Sprinter</span>
+            </div>
+        </div>
+        <div class="athlete__content">
+            <span class="eyebrow eyebrow--accent reveal reveal--fade" data-reveal>The athlete story</span>
+            <h2 class="display-lg athlete__title reveal" data-reveal>
+                Every record <span class="editorial">begins</span> with a choice
+            </h2>
+            <p class="body-lg reveal reveal--delay-1" data-reveal>
+                At 5am, when the track is empty and the only sound is breath on cold air, champions are made. Mai Tr&#7847;n has worn TDH for seven seasons &#8212; through injury, recovery, and the national record that almost wasn't.
+            </p>
+            <blockquote class="athlete__quote reveal reveal--delay-2" data-reveal>
+                <span class="editorial">"</span>TDH doesn't make gear. It makes belief you can wear.<span class="editorial">"</span>
+            </blockquote>
+            <div class="athlete__cta reveal reveal--delay-3" data-reveal>
+                <a asp-controller="Products" asp-action="Index" class="btn" data-magnetic data-ripple data-cursor="link">
+                    <span>Shop Mai's kit</span><span class="btn__arrow">&#8594;</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══ REVIEWS ═══ -->
+<section class="section reviews">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow eyebrow--accent reveal reveal--fade" data-reveal>In their words</span>
+            <h2 class="display-lg reveal" data-reveal>Customer <span class="editorial">reviews</span></h2>
+        </div>
+        <div class="reviews__grid">
+            <article class="review-card reveal" data-reveal data-tilt data-cursor="card" style="transition-delay: 0s">
+                <div class="review-card__top">
+                    <span class="reviews__stars" data-rating="5">
+                        <span class="reviews__star" style="animation-delay: 0.2s">&#9733;</span>
+                        <span class="reviews__star" style="animation-delay: 0.3s">&#9733;</span>
+                        <span class="reviews__star" style="animation-delay: 0.4s">&#9733;</span>
+                        <span class="reviews__star" style="animation-delay: 0.5s">&#9733;</span>
+                        <span class="reviews__star" style="animation-delay: 0.6s">&#9733;</span>
+                    </span>
+                    <span class="verified-badge">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4" /><path d="M12 2l2.4 1.8 3 .3.3 3L19.5 9l1.8 2.4-1.8 2.4.3 3-3 .3L12 22l-2.4-1.8-3-.3-.3-3L4.5 15l1.8-2.4L4.5 9l1.8-2.4-.3-3 3-.3L12 2z" /></svg>
+                        <span>Verified</span>
+                    </span>
+                </div>
+                <p class="review-card__text">"The Velocity kit is the first gear that feels like it disappears mid-run. I forget I am wearing it &#8212; that is the highest compliment I can give."</p>
+                <div class="review-card__foot">
+                    <span class="review-card__avatar">L</span>
+                    <div>
+                        <span class="review-card__name">Linh Nguy&#7877;n</span>
+                        <span class="review-card__role">Marathon runner</span>
+                    </div>
+                </div>
+            </article>
+            <article class="review-card reveal" data-reveal data-tilt data-cursor="card" style="transition-delay: 0.12s">
+                <div class="review-card__top">
+                    <span class="reviews__stars" data-rating="5">
+                        <span class="reviews__star" style="animation-delay: 0.2s">&#9733;</span>
+                        <span class="reviews__star" style="animation-delay: 0.3s">&#9733;</span>
+                        <span class="reviews__star" style="animation-delay: 0.4s">&#9733;</span>
+                        <span class="reviews__star" style="animation-delay: 0.5s">&#9733;</span>
+                        <span class="reviews__star" style="animation-delay: 0.6s">&#9733;</span>
+                    </span>
+                    <span class="verified-badge">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4" /><path d="M12 2l2.4 1.8 3 .3.3 3L19.5 9l1.8 2.4-1.8 2.4.3 3-3 .3L12 22l-2.4-1.8-3-.3-.3-3L4.5 15l1.8-2.4L4.5 9l1.8-2.4-.3-3 3-.3L12 2z" /></svg>
+                        <span>Verified</span>
+                    </span>
+                </div>
+                <p class="review-card__text">"My students moved to TDH rackets last season. The control and feel are genuinely in another tier. Worth every &#273;&#7891;ng."</p>
+                <div class="review-card__foot">
+                    <span class="review-card__avatar">&#272;</span>
+                    <div>
+                        <span class="review-card__name">&#272;&#7913;c Ph&#7841;m</span>
+                        <span class="review-card__role">Badminton coach</span>
+                    </div>
+                </div>
+            </article>
+            <article class="review-card reveal" data-reveal data-tilt data-cursor="card" style="transition-delay: 0.24s">
+                <div class="review-card__top">
+                    <span class="reviews__stars" data-rating="5">
+                        <span class="reviews__star" style="animation-delay: 0.2s">&#9733;</span>
+                        <span class="reviews__star" style="animation-delay: 0.3s">&#9733;</span>
+                        <span class="reviews__star" style="animation-delay: 0.4s">&#9733;</span>
+                        <span class="reviews__star" style="animation-delay: 0.5s">&#9733;</span>
+                        <span class="reviews__star" style="animation-delay: 0.6s">&#9733;</span>
+                    </span>
+                    <span class="verified-badge">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4" /><path d="M12 2l2.4 1.8 3 .3.3 3L19.5 9l1.8 2.4-1.8 2.4.3 3-3 .3L12 22l-2.4-1.8-3-.3-.3-3L4.5 15l1.8-2.4L4.5 9l1.8-2.4-.3-3 3-.3L12 2z" /></svg>
+                        <span>Verified</span>
+                    </span>
+                </div>
+                <p class="review-card__text">"Premium is an overused word, but TDH actually earns it. Stitching, fit, fabric &#8212; everything is considered. It looks as good as it performs."</p>
+                <div class="review-card__foot">
+                    <span class="review-card__avatar">S</span>
+                    <div>
+                        <span class="review-card__name">Sarah K.</span>
+                        <span class="review-card__role">CrossFit athlete</span>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ═══ GALLERY ═══ -->
+<section class="section gallery">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow eyebrow--accent reveal reveal--fade" data-reveal>@@tdhsport</span>
+            <div class="section-head__row">
+                <h2 class="display-lg reveal" data-reveal>From the <span class="editorial">community</span></h2>
+                <a href="#" class="link-underline reveal reveal--delay-2" data-reveal data-cursor="link">Follow on Instagram &#8594;</a>
+            </div>
+        </div>
+    </div>
+    <div class="gallery__grid">
+        <a href="#" class="gallery__item reveal reveal--clip" data-reveal data-cursor="view" style="transition-delay: 0s">
+            <div class="zoom-wrap gallery__zoom"><img src="https://images.pexels.com/photos/33995248/pexels-photo-33995248.jpeg?auto=compress&cs=tinysrgb&w=900" alt="TDH community" loading="lazy" /></div>
+            <span class="gallery__handle">@@tdhsportt</span>
+        </a>
+        <a href="#" class="gallery__item reveal reveal--clip" data-reveal data-cursor="view" style="transition-delay: 0.06s">
+            <div class="zoom-wrap gallery__zoom"><img src="https://images.pexels.com/photos/29719226/pexels-photo-29719226.jpeg?auto=compress&cs=tinysrgb&w=900" alt="TDH community" loading="lazy" /></div>
+            <span class="gallery__handle">@@tdhsport</span>
+        </a>
+        <a href="#" class="gallery__item reveal reveal--clip" data-reveal data-cursor="view" style="transition-delay: 0.12s">
+            <div class="zoom-wrap gallery__zoom"><img src="https://images.pexels.com/photos/12887090/pexels-photo-12887090.jpeg?auto=compress&cs=tinysrgb&w=900" alt="TDH community" loading="lazy" /></div>
+            <span class="gallery__handle">@@tdhsport</span>
+        </a>
+        <a href="#" class="gallery__item reveal reveal--clip" data-reveal data-cursor="view" style="transition-delay: 0.18s">
+            <div class="zoom-wrap gallery__zoom"><img src="https://images.pexels.com/photos/16976087/pexels-photo-16976087.jpeg?auto=compress&cs=tinysrgb&w=900" alt="TDH community" loading="lazy" /></div>
+            <span class="gallery__handle">@@tdhsport</span>
+        </a>
+        <a href="#" class="gallery__item reveal reveal--clip" data-reveal data-cursor="view" style="transition-delay: 0.24s">
+            <div class="zoom-wrap gallery__zoom"><img src="https://images.pexels.com/photos/30555529/pexels-photo-30555529.jpeg?auto=compress&cs=tinysrgb&w=900" alt="TDH community" loading="lazy" /></div>
+            <span class="gallery__handle">@@tdhsport</span>
+        </a>
+        <a href="#" class="gallery__item reveal reveal--clip" data-reveal data-cursor="view" style="transition-delay: 0.3s">
+            <div class="zoom-wrap gallery__zoom"><img src="https://images.pexels.com/photos/33491436/pexels-photo-33491436.jpeg?auto=compress&cs=tinysrgb&w=900" alt="TDH community" loading="lazy" /></div>
+            <span class="gallery__handle">@@tdhsport</span>
+        </a>
+    </div>
+</section>
+
+<!-- ═══ NEWSLETTER ═══ -->
+<section class="section section--dark newsletter" id="contact">
+    <div class="container newsletter__inner">
+        <div class="newsletter__head">
+            <span class="eyebrow eyebrow--accent reveal reveal--fade" data-reveal>Join the movement</span>
+            <h2 class="display-lg newsletter__title reveal" data-reveal>Be first in <span class="editorial">line</span></h2>
+            <p class="body-lg newsletter__desc reveal reveal--delay-1" data-reveal>
+                Early access to drops, athlete stories and members-only pricing. No noise &#8212; just the signal.
+            </p>
+        </div>
+        <form class="newsletter__form reveal reveal--delay-2" data-reveal>
+            <div class="newsletter__field">
+                <input type="email" placeholder="your@email.com" required aria-label="Email address" data-cursor="link" />
+                <button type="submit" class="btn newsletter__submit" data-magnetic data-ripple data-cursor="link">
+                    <span class="newsletter__submit-text">Subscribe</span><span class="btn__arrow">&#8594;</span>
+                </button>
+            </div>
+            <span class="newsletter__note">By subscribing you agree to our privacy policy.</span>
+        </form>
+    </div>
+</section>
